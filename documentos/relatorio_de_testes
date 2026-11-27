@@ -1,0 +1,12 @@
+Relatório de validação final
+
+- Backend: 5 testes aprovados e 1 ignorado na última execução. O teste de integração com operações CRUD foi ignorado nessa execução.
+- PostgreSQL e API: conexão confirmada; a API retornou 6 produtos e 4 categorias.
+- Frontend: 18/18 testes aprovados. Os produtos e as categorias foram carregados pela API.
+- Imagens: as sete imagens locais foram verificadas.
+- Filtros: as quatro categorias funcionaram, exibindo 2 lanches, 2 pratos, 1 sobremesa e 1 bebida.
+- Carrinho e cálculos: adição de produtos, ajuste de quantidades, subtotais e total foram validados.
+- Confirmação: o fluxo de confirmação simulada foi validado; nenhum pedido é persistido.
+- Build do frontend: concluído com sucesso.
+
+Resultado: validação final aprovada para os fluxos verificados.
